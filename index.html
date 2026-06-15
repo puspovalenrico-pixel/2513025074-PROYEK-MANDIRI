@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sci-Fi Solar System HUD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="ui-panel" class="hud-panel">
+        <h1>SYS.NAV // TATA SURYA</h1>
+        <p>[&#8635;] <strong>Rotasi:</strong> Klik & Geser mouse</p>
+        <p>[&#10016;] <strong>Pan:</strong> Tahan <span class="key">Shift</span> + Geser</p>
+        <p>[&#8597;] Scroll untuk <strong>Zoom In/Out</strong></p>
+        <p>[&#8857;] <strong>Klik Planet</strong> untuk analisis data</p>
+    </div>
+
+    <div id="info-panel" class="hud-panel">
+        <span id="close-btn">&times;</span>
+        <h2 id="info-title">NAMA PLANET</h2>
+        <p id="info-desc">Menganalisis data atmosferik dan geologis...</p>
+    </div>
+
+    <canvas id="spaceCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
